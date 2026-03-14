@@ -1,0 +1,33 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Minimum Python requirement artifacts
+.venv/
+venv/
+ENV/
+env/
+
+# Environment files
+.env
+.env.local
+
+# Database
+agent_audit.db
+
+# Output directory (we don't want to commit generated resumes/cover letters)
+output/
+
+# Input directory (users shouldn't commit their personal resume)
+input/
+
+# OS/Editor files
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+/tmp/
